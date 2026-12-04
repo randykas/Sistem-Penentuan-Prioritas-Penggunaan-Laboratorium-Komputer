@@ -43,3 +43,7 @@ NIM               : 2609076039
 
 # SUMBER REFERENSI
   Dokumentasi resmi Java (Oracle): https://docs.oracle.com/en/java/javase/21/docs/api/
+
+  # Flowchart
+  <img width="1801" height="1526" alt="flowchart" src="https://github.com/user-attachments/assets/a5e8a99d-7e7a-4825-b9b3-26158480c241" />
+
